@@ -1,5 +1,6 @@
 local-cdn
-
+.DS_Store
+src/media
 
 
 # Byte-compiled / optimized / DLL files

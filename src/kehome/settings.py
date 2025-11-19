@@ -41,6 +41,10 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     # third-party apps
     "social_django",
+    "easy_thumbnails",
+    "django_extensions",
+    # local apps
+    "images.apps.ImagesConfig",
 ]
 
 MIDDLEWARE = [

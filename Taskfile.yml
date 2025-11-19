@@ -15,6 +15,11 @@ tasks:
     desc: Run development server
     cmds:
       - "{{.DJANGO}} runserver"
+  
+  runserver:
+    desc: Run development server
+    cmds:
+      - "{{.DJANGO}} runserver_plus --cert-file cert.crt"
 
   makemigrations:
     desc: Create migrations based on model changes
